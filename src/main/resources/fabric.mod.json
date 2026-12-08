@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "coin_of_flight",
+	"version": "${version}",
+	"name": "Coin of Flight",
+	"description": "A coin that grants flight in Survival while carried or equipped in Curios Fabric.",
+	"license": "CC0-1.0",
+	"icon": "assets/coin_of_flight/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"org.broulf.CoinOfFlight"
+		]
+	},
+	"mixins": [
+		"coin_of_flight.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"curiosfabric": ">=9.7.1"
+	}
+}

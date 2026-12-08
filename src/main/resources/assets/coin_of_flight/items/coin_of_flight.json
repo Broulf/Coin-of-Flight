@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "coin_of_flight:item/coin_of_flight"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "FGF",
+    "GSG",
+    "GGG"
+  ],
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "F": { "item": "minecraft:feather" },
+    "S": { "item": "minecraft:nether_star" }
+  },
+  "result": {
+    "id": "coin_of_flight:coin_of_flight"
+  }
+}

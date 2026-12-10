@@ -1,0 +1,4 @@
+/gamemode spectator
+/gamemode survival
+/gamemode creative
+/gamemode survival

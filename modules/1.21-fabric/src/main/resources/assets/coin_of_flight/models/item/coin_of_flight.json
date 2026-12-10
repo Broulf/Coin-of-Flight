@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "coin_of_flight:item/coin_of_flight"
+  }
+}
